@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-25T22:57:25Z",
+  "generated_at_utc": "2026-11-26T22:45:23Z",
   "as_of_market_date": "2026-11-25",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -39,11 +39,11 @@
     {
       "name": "dev",
       "label": "round 1 \u00b7 entrant",
-      "equity": 100020.18,
-      "pnl": 20.18,
+      "equity": 100020.19,
+      "pnl": 20.19,
       "ret": 0.0002,
       "trades": 54,
-      "cash": 100020.18,
+      "cash": 100020.19,
       "holdings": []
     },
     {
@@ -325,11 +325,11 @@
     {
       "name": "arnav",
       "label": "round 1 \u00b7 entrant",
-      "equity": 91795.86,
-      "pnl": -8204.14,
+      "equity": 91795.85,
+      "pnl": -8204.15,
       "ret": -0.082,
       "trades": 156,
-      "cash": 91795.86,
+      "cash": 91795.85,
       "holdings": []
     },
     {
@@ -366,11 +366,11 @@
     {
       "name": "yog",
       "label": "round 1 \u00b7 entrant",
-      "equity": 90648.12,
-      "pnl": -9351.88,
+      "equity": 90648.13,
+      "pnl": -9351.87,
       "ret": -0.0935,
       "trades": 102,
-      "cash": 16857.08,
+      "cash": 16857.09,
       "holdings": [
         {
           "t": "XLV",
@@ -393,11 +393,11 @@
     {
       "name": "krunal",
       "label": "round 1 \u00b7 entrant",
-      "equity": 90648.12,
-      "pnl": -9351.88,
+      "equity": 90648.13,
+      "pnl": -9351.87,
       "ret": -0.0935,
       "trades": 102,
-      "cash": 16857.08,
+      "cash": 16857.09,
       "holdings": [
         {
           "t": "XLV",
@@ -466,11 +466,11 @@
     {
       "name": "rohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 88784.41,
-      "pnl": -11215.59,
+      "equity": 88784.42,
+      "pnl": -11215.58,
       "ret": -0.1122,
       "trades": 114,
-      "cash": 81646.26,
+      "cash": 81646.27,
       "holdings": [
         {
           "t": "XLV",
@@ -574,21 +574,21 @@
     {
       "name": "aksham",
       "label": "round 1 \u00b7 entrant",
-      "equity": 84185.25,
-      "pnl": -15814.75,
+      "equity": 84185.26,
+      "pnl": -15814.74,
       "ret": -0.1581,
       "trades": 195,
-      "cash": 84185.25,
+      "cash": 84185.26,
       "holdings": []
     },
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81758.56,
-      "pnl": -18241.44,
+      "equity": 81758.57,
+      "pnl": -18241.43,
       "ret": -0.1824,
       "trades": 90,
-      "cash": 42653.68,
+      "cash": 42653.69,
       "holdings": [
         {
           "t": "XLP",
